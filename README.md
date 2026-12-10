@@ -1,14 +1,5 @@
 # PCOSense AI: AI-Based PCOS Symptoms Risk Screening and Analysis
 
-> **Academic Mini-Project (2026–27)**  
-> **Institution:** Government Engineering College, Hassan  
-> **Department:** Department of Computer Science and Engineering  
-> **Project Guide:** Ms. Lakshmi K C, Assistant Professor, Dept. of CSE  
-> **Student Team:**
-> - B H Sannidhi (4GH24CS016)
-> - Benakashetti Pooja (4GH24CS017)
-> - Diya Shetty (4GH24CS044)
-> - Devanagouda (4GH25CS401)
 >
 > **Brand Name:** PCOSense AI  
 > **Tagline:** *Understand Your Body. Take Control of Your Health.*
