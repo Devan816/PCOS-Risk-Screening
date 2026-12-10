@@ -1,0 +1,234 @@
+{
+  "selected_model": "Logistic Regression",
+  "selection_reason": "Selected empirically based on superior weighted F1-Score, Sensitivity, and balanced class recall on holdout test set.",
+  "is_demonstration_mode": true,
+  "limitations_statement": "This machine learning model was benchmarked on synthetic Rotterdam criteria aligned distributions for academic demonstration. It has not been cleared as a medical device and cannot replace in-person physician consultation, hormonal blood assays (LH/FSH/Testosterone), or pelvic ultrasound.",
+  "academic_info": {
+    "project": "AI-Based PCOS Symptoms Risk Screening and Analysis",
+    "institution": "Government Engineering College, Hassan",
+    "department": "Computer Science and Engineering",
+    "academic_year": "2026\u201327",
+    "team": [
+      {
+        "name": "B H Sannidhi",
+        "usn": "4GH24CS016"
+      },
+      {
+        "name": "Benakashetti Pooja",
+        "usn": "4GH24CS017"
+      },
+      {
+        "name": "Diya Shetty",
+        "usn": "4GH24CS044"
+      },
+      {
+        "name": "Devanagouda",
+        "usn": "4GH25CS401"
+      }
+    ],
+    "guide": "Ms. Lakshmi K C"
+  },
+  "comparison": {
+    "Logistic Regression": {
+      "accuracy": 0.9125,
+      "precision": 0.9182,
+      "recall": 0.9125,
+      "sensitivity": 0.9125,
+      "specificity": 0.9553,
+      "f1_score": 0.914,
+      "roc_auc": 0.9854,
+      "confusion_matrix": [
+        [
+          169,
+          7,
+          0
+        ],
+        [
+          8,
+          53,
+          2
+        ],
+        [
+          0,
+          11,
+          70
+        ]
+      ],
+      "classes": [
+        "Low Risk",
+        "Moderate Risk",
+        "Higher Risk"
+      ]
+    },
+    "Random Forest Classifier": {
+      "accuracy": 0.875,
+      "precision": 0.888,
+      "recall": 0.875,
+      "sensitivity": 0.875,
+      "specificity": 0.944,
+      "f1_score": 0.8795,
+      "roc_auc": 0.9753,
+      "confusion_matrix": [
+        [
+          159,
+          17,
+          0
+        ],
+        [
+          3,
+          49,
+          11
+        ],
+        [
+          0,
+          9,
+          72
+        ]
+      ],
+      "classes": [
+        "Low Risk",
+        "Moderate Risk",
+        "Higher Risk"
+      ]
+    },
+    "Gradient Boosting Classifier": {
+      "accuracy": 0.8875,
+      "precision": 0.8841,
+      "recall": 0.8875,
+      "sensitivity": 0.8875,
+      "specificity": 0.9402,
+      "f1_score": 0.8853,
+      "roc_auc": 0.9802,
+      "confusion_matrix": [
+        [
+          168,
+          8,
+          0
+        ],
+        [
+          12,
+          42,
+          9
+        ],
+        [
+          0,
+          7,
+          74
+        ]
+      ],
+      "classes": [
+        "Low Risk",
+        "Moderate Risk",
+        "Higher Risk"
+      ]
+    }
+  },
+  "feature_importances": [
+    {
+      "feature": "cycle_regularity_Regular",
+      "importance": 2.3643
+    },
+    {
+      "feature": "symptom_facial_hair",
+      "importance": 1.9379
+    },
+    {
+      "feature": "symptom_acne",
+      "importance": 1.547
+    },
+    {
+      "feature": "symptom_skin_patches",
+      "importance": 1.433
+    },
+    {
+      "feature": "cycle_regularity_Irregular",
+      "importance": 1.3707
+    },
+    {
+      "feature": "missed_periods_Several months",
+      "importance": 1.2727
+    },
+    {
+      "feature": "symptom_weight_gain",
+      "importance": 1.248
+    },
+    {
+      "feature": "symptom_hair_thinning",
+      "importance": 1.1994
+    },
+    {
+      "feature": "missed_periods_Never",
+      "importance": 1.158
+    },
+    {
+      "feature": "missed_periods_Occasionally",
+      "importance": 1.0968
+    },
+    {
+      "feature": "cycle_regularity_Absent",
+      "importance": 1.0487
+    },
+    {
+      "feature": "missed_periods_Frequently",
+      "importance": 0.9904
+    },
+    {
+      "feature": "family_history_Yes",
+      "importance": 0.4891
+    },
+    {
+      "feature": "family_history_No",
+      "importance": 0.2918
+    },
+    {
+      "feature": "bmi",
+      "importance": 0.2627
+    },
+    {
+      "feature": "cycle_length",
+      "importance": 0.262
+    },
+    {
+      "feature": "symptom_mood_changes",
+      "importance": 0.2473
+    },
+    {
+      "feature": "symptom_fatigue",
+      "importance": 0.2169
+    },
+    {
+      "feature": "family_history_Unknown",
+      "importance": 0.2013
+    },
+    {
+      "feature": "period_duration",
+      "importance": 0.0933
+    },
+    {
+      "feature": "age",
+      "importance": 0.0716
+    }
+  ],
+  "feature_groups": {
+    "numerical": [
+      "age",
+      "bmi",
+      "cycle_length",
+      "period_duration"
+    ],
+    "categorical": [
+      "family_history",
+      "cycle_regularity",
+      "missed_periods"
+    ],
+    "binary": [
+      "symptom_acne",
+      "symptom_facial_hair",
+      "symptom_hair_thinning",
+      "symptom_weight_gain",
+      "symptom_skin_patches",
+      "symptom_fatigue",
+      "symptom_mood_changes"
+    ]
+  }
+}
